@@ -1,5 +1,5 @@
-# My AI Tool
+# Hypereal.tech
 
-My AI Tool is an AI-powered platform that helps users generate content faster.
+Hypereal.tech is an advanced immersive AI and XR technology platform.
 
-👉 Official website: https://monsite.com
+🔗 Official website: https://hypereal.tech/
